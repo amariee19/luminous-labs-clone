@@ -43,8 +43,9 @@ export function NavbarDemo() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <div className="absolute top-3.5 lg:top-10  w-full bg-transparent">
-      <Navbar>
+    <div className="absolute top-3.5 lg:top-14 w-full bg-transparent">
+      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-10">
+        <Navbar>
         {/* Desktop Navigation */}
         <NavBody>
           <NavbarLogo />
@@ -98,7 +99,7 @@ export function NavbarDemo() {
           </MobileNavMenu>
         </MobileNav>
       </Navbar>
-      
+      </div>
 
       {/* Navbar */}
     </div>
